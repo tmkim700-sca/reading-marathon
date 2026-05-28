@@ -1,0 +1,6 @@
+{
+  "name": "Speed Reading & Goal Tracker",
+  "description": "A speed reading prototyping application that helps users manage their reading goals and pace through pacing mechanisms and tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
